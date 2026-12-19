@@ -22,13 +22,14 @@ const OnBoardingScreen = ({ navigation }) => {
     return () => clearTimeout(timer);
   }, [currentScreen]);
 
-  const handleNext = () => {
-    if (currentScreen === 1) {
-      setCurrentScreen(2);
-    } else if (currentScreen === 2) {
-      navigation.replace('Login');
-    }
-  };
+ const handleNext = async () => {
+  if (currentScreen === 1) {
+    setCurrentScreen(2);
+  } else if (currentScreen === 2) {
+    await AsyncStorage.setItem('hasSeenOnboarding', 'true');
+    navigation.replace('Login');
+  }
+};
 
   const handlePrevious = () => {
     setCurrentScreen(1);
