@@ -11,7 +11,6 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 const OnBoardingScreen = ({ navigation }) => {
   const [currentScreen, setCurrentScreen] = useState(0);
 
-
   useEffect(() => {
     if (currentScreen !== 0) return;
 
@@ -22,14 +21,14 @@ const OnBoardingScreen = ({ navigation }) => {
     return () => clearTimeout(timer);
   }, [currentScreen]);
 
- const handleNext = async () => {
-  if (currentScreen === 1) {
-    setCurrentScreen(2);
-  } else if (currentScreen === 2) {
-    await AsyncStorage.setItem('hasSeenOnboarding', 'true');
-    navigation.replace('Login');
-  }
-};
+  const handleNext = async () => {
+    if (currentScreen === 1) {
+      setCurrentScreen(2);
+    } else if (currentScreen === 2) {
+      await AsyncStorage.setItem('hasSeenOnboarding', 'true');
+      navigation.replace('Login');
+    }
+  };
 
   const handlePrevious = () => {
     setCurrentScreen(1);
@@ -42,7 +41,7 @@ const OnBoardingScreen = ({ navigation }) => {
         barStyle="light-content"
       />
 
-     // Screen 1 
+      {/* SCREEN 1 */}
       {currentScreen === 0 && (
         <View className="flex-1 items-center justify-center bg-[#102A56] px-6">
 
@@ -58,7 +57,7 @@ const OnBoardingScreen = ({ navigation }) => {
             Smart Visitor. Secure Community.
           </Text>
 
-          <View className="absolute bottom-12">
+          <View className="absolute bottom-16">
             <Text className="text-xs tracking-widest text-blue-200">
               SECURE • SIMPLE • SMART
             </Text>
@@ -67,9 +66,9 @@ const OnBoardingScreen = ({ navigation }) => {
         </View>
       )}
 
-    // SCREEN 2: GUARD
+      {/* SCREEN 2: GUARD */}
       {currentScreen === 1 && (
-        <View className="flex-1 items-center justify-between px-6 py-12">
+        <View className="flex-1 items-center justify-between px-6 pt-12 pb-20">
 
           <View className="mt-10 items-center">
             <View className="mb-8 h-40 w-40 items-center justify-center rounded-full bg-blue-100">
@@ -105,9 +104,9 @@ const OnBoardingScreen = ({ navigation }) => {
         </View>
       )}
 
-// SCREEN 3: RESIDENT
+      {/* SCREEN 3: RESIDENT */}
       {currentScreen === 2 && (
-        <View className="flex-1 items-center justify-between px-6 py-12">
+        <View className="flex-1 items-center justify-between px-6 pt-12 pb-20">
 
           <View className="mt-10 items-center">
             <View className="mb-8 h-40 w-40 items-center justify-center rounded-full bg-green-100">
@@ -159,6 +158,6 @@ const OnBoardingScreen = ({ navigation }) => {
       )}
     </View>
   );
-}
+};
 
 export default OnBoardingScreen;
