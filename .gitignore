@@ -39,3 +39,19 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+firebase-service-account.json
+
+.vercel
+
+# Firebase configuration (review before publishing)
+google-services.json
+GoogleService-Info.plist
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel/

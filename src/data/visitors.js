@@ -1,0 +1,36 @@
+
+export const initialVisitors = [
+  {
+    id: '1',
+    name: 'Rahul Sharma',
+    phone: '9876543210',
+    flat: 'A-204',
+    residentName: 'Resident',
+    purpose: 'Personal Visit',
+    status: 'Pending',
+    time: '10:30 AM',
+    photo: 'https://randomuser.me/api/portraits/men/32.jpg',
+  },
+  {
+    id: '2',
+    name: 'Amit Patil',
+    phone: '9876543211',
+    flat: 'B-102',
+    residentName: 'Resident',
+    purpose: 'Delivery',
+    status: 'Approved',
+    time: '11:15 AM',
+    photo: 'https://randomuser.me/api/portraits/men/45.jpg',
+  },
+  {
+    id: '3',
+    name: 'Sneha Joshi',
+    phone: '9876543212',
+    flat: 'A-204',
+    residentName: 'Resident',
+    purpose: 'Meeting',
+    status: 'Pending',
+    time: '12:00 PM',
+    photo: 'https://randomuser.me/api/portraits/women/44.jpg',
+  },
+];
