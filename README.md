@@ -2,42 +2,7 @@
 
 A mobile-based visitor management application designed to make residential community entry more organized and secure. Security guards can manage visitor registrations and monitor their status, while residents can review visitor requests and approve or reject them.
 
-> **Demo:** [▶ Watch the application walkthrough](readme-assets/demo/guest-management-demo.mp4)
-
-## Screenshots
-
-### App launch and onboarding
-
-| Splash Screen | Security Guard Onboarding | Resident Onboarding |
-|---|---|---|
-| ![Splash screen](readme-assets/screenshots/splash-screen.webp) | ![Guard onboarding](readme-assets/screenshots/guard-onboarding.webp) | ![Resident onboarding](readme-assets/screenshots/resident-onboarding.webp) |
-
-### Authentication and registration
-
-| Guard Login | Guard Signup | Registration Success |
-|---|---|---|
-| ![Guard login](readme-assets/screenshots/guard-login.webp) | ![Guard signup](readme-assets/screenshots/guard-signup.webp) | ![Guard registration success](readme-assets/screenshots/guard-registration-success.webp) |
-
-### Security guard module
-
-| Guard Dashboard with QR Code | Visitor Registration Form | Pending Visitors |
-|---|---|---|
-| ![Guard dashboard QR](readme-assets/screenshots/guard-dashboard-qr.webp) | ![Visitor registration](readme-assets/screenshots/visitor-registration-form.webp) | ![Pending visitors](readme-assets/screenshots/guard-dashboard-pending-visitors.webp) |
-
-### Resident module
-
-| Resident Requests | Visitor Approval | Empty Requests |
-|---|---|---|
-| ![Resident requests](readme-assets/screenshots/resident-dashboard-requests.webp) | ![Visitor approval](readme-assets/screenshots/resident-visitor-approval.webp) | ![No pending requests](readme-assets/screenshots/resident-empty-requests.webp) |
-
-### Visitor history and status
-
-| Resident Visitor History | Guard Dashboard - Approved |
-|---|---|
-| ![Resident history](readme-assets/screenshots/resident-visitor-history.webp) | ![Guard approved dashboard](readme-assets/screenshots/guard-dashboard-approved.webp) |
-
 ## Features
-
 ### Security Guard
 - Guard account registration and login.
 - Role-based access to the guard module.
@@ -156,8 +121,45 @@ Below is an overview of the main project directories and files.
 5. The resident reviews the request and approves or rejects it.
 6. The guard can view the updated status and visitor history.
 
+> **Demo:** [▶ Watch the application walkthrough](readme-assets/demo/guest-management-demo.mp4)
+
+
+## Screenshots
+
+### App launch and onboarding
+
+| Splash Screen | Security Guard Onboarding | Resident Onboarding |
+|---|---|---|
+| ![Splash screen](readme-assets/screenshots/splash-screen.webp) | ![Guard onboarding](readme-assets/screenshots/guard-onboarding.webp) | ![Resident onboarding](readme-assets/screenshots/resident-onboarding.webp) |
+
+### Authentication and registration
+
+| Guard Login | Guard Signup | Registration Success |
+|---|---|---|
+| ![Guard login](readme-assets/screenshots/guard-login.webp) | ![Guard signup](readme-assets/screenshots/guard-signup.webp) | ![Guard registration success](readme-assets/screenshots/guard-registration-success.webp) |
+
+### Security guard module
+
+| Guard Dashboard with QR Code | Visitor Registration Form | Pending Visitors |
+|---|---|---|
+| ![Guard dashboard QR](readme-assets/screenshots/guard-dashboard-qr.webp) | ![Visitor registration](readme-assets/screenshots/visitor-registration-form.webp) | ![Pending visitors](readme-assets/screenshots/guard-dashboard-pending-visitors.webp) |
+
+### Resident module
+
+| Resident Requests | Visitor Approval | Empty Requests |
+|---|---|---|
+| ![Resident requests](readme-assets/screenshots/resident-dashboard-requests.webp) | ![Visitor approval](readme-assets/screenshots/resident-visitor-approval.webp) | ![No pending requests](readme-assets/screenshots/resident-empty-requests.webp) |
+
+### Visitor history and status
+
+| Resident Visitor History | Guard Dashboard - Approved |
+|---|---|
+| ![Resident history](readme-assets/screenshots/resident-visitor-history.webp) | ![Guard approved dashboard](readme-assets/screenshots/guard-dashboard-approved.webp) |
+
+
 ## Author
 
 **Nikita Kothiwala**
+
 
 - GitHub: [Nikita Kothiwala](https://github.com/Nikita-kothiwala)
