@@ -123,6 +123,7 @@ Below is an overview of the main project directories and files.
 
 > **Demo:** [▶ Watch the application walkthrough](readme-assets/demo/guest-management-demo.mp4)
 
+
 ## Screenshots
 
 ### App launch and onboarding
